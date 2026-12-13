@@ -103,7 +103,7 @@ class _HomeState extends State<Home> with SingleTickerProviderStateMixin {
               AnimatedBuilder(
                 animation: _c,
                 builder: (_, child) => Transform.translate(offset: Offset(0, -8 * _c.value), child: child),
-                child: const Text('🎮', style: TextStyle(fontSize: 84)),
+                child: Image.asset('assets/logo.png', width: 130, height: 130),
               ),
               const Text('Party Games',
                   style: TextStyle(fontSize: 40, fontWeight: FontWeight.w900, color: gold, shadows: [Shadow(color: goldDark, blurRadius: 24)])),
